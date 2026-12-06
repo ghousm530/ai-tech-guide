@@ -1,1 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AI & Tech Guide - Explore AI tools, technology tutorials, software guides and the latest digital innovations.">
+<title>AI & Tech Guide | Explore the Future</title>
 
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  color: #172033;
+  line-height: 1.6;
+}
+
+header {
+  background: #101c35;
+  color: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #45c6ff;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #45c6ff;
+}
+
+.hero {
+  background: linear-gradient(120deg, #101c35, #174c80);
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 6vw, 52px);
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #d7e7f7;
+  font-size: 17px;
+}
+
+.hero button {
+  margin-top: 25px;
+  padding: 14px 27px;
+  border: none;
+  border-radius: 7px;
+  background: #45c6ff;
+  color: #10213b;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #68758b;
+  margin-bottom: 25px;
+}
+
+.categories {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.category {
+  background: white;
+  border: 1px solid #dce4ef;
+  padding: 10px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  color: #243a59;
+}
+
+.category:hover,
+.category.active {
+  background: #174c80;
+  color: white;
+}
+
+.search {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.search input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dce4ef;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.blog-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e4eaf2;
+  transition: 0.2s;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px #17203315;
+}
+
+.card-image {
+  height: 160px;
+  background: linear-gradient(135deg, #174c80, #45c6ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 55px;
+}
+
+.card-content {
+  padding: 22px;
+}
+
+.tag {
+  color: #0878b9;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.card-content h3 {
+  margin: 10px 0;
+  font-size: 19px;
+}
+
+.card-content p {
+  color: #68758b;
+  font-size: 14px;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 15px;
+  color: #0878b9;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.empty {
+  display: none;
+  color: #68758b;
+  padding: 25px 0;
+}
+
+.about {
+  background: #eaf3fc;
+  border-radius: 12px;
+  padding: 35px;
+  margin-top: 55px;
+}
+
+footer {
+  background: #101c35;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+  margin-top: 40px;
+}
+
+footer p {
+  color: #c7d3e4;
+  font-size: 14px;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+  }
+  nav {
+    justify-content: center;
+    gap: 13px;
+  }
+  .hero {
+    padding: 65px 18px;
+  }
+  .container {
+    padding: 35px 16px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">AI & <span>Tech Guide</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#articles">Articles</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Explore the Future of Technology</h1>
+  <p>
+    Discover AI tools, learn new technologies,
+    explore software tutorials and stay updated
+    with the digital world.
+  </p>
+  <button onclick="document.getElementById('articles').scrollIntoView({behavior:'smooth'})">
+    Explore Articles
+  </button>
+</section>
+
+<main class="container">
+
+  <h2 class="section-title" id="categories">Explore Categories</h2>
+  <p class="subtitle">Learn something new every day.</p>
+
+  <div class="categories">
+    <button class="category active" data-category="All">All</button>
+    <button class="category" data-category="AI Tools">AI Tools</button>
+    <button class="category" data-category="Technology">Technology</button>
+    <button class="category" data-category="Tutorials">Tutorials</button>
+    <button class="category" data-category="Software">Software</button>
+  </div>
+
+  <h2 class="section-title" id="articles">Latest Articles</h2>
+
+  <div class="search">
+    <input type="search" id="searchInput"
+    placeholder="Search articles...">
+  </div>
+
+  <div class="blog-grid" id="blogGrid">
+
+    <article class="blog-card" data-category="AI Tools">
+      <div class="card-image">🤖</div>
+      <div class="card-content">
+        <span class="tag">AI TOOLS</span>
+        <h3>Introduction to Artificial Intelligence</h3>
+        <p>Discover what AI is and how it is changing our digital world.</p>
+        <a href="#" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="blog-card" data-category="Technology">
+      <div class="card-image">💻</div>
+      <div class="card-content">
+        <span class="tag">TECHNOLOGY</span>
+        <h3>Technology Trends for Beginners</h3>
+        <p>Explore important technology concepts and digital innovations.</p>
+        <a href="#" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="blog-card" data-category="Tutorials">
+      <div class="card-image">🌐</div>
+      <div class="card-content">
+        <span class="tag">TUTORIALS</span>
+        <h3>How Websites Work</h3>
+        <p>Learn the basics of HTML, CSS and JavaScript.</p>
+        <a href="#" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="blog-card" data-category="Software">
+      <div class="card-image">⚙️</div>
+      <div class="card-content">
+        <span class="tag">SOFTWARE</span>
+        <h3>Understanding Modern Software</h3>
+        <p>Learn how software tools help people work smarter.</p>
+        <a href="#" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="blog-card" data-category="AI Tools">
+      <div class="card-image">✨</div>
+      <div class="card-content">
+        <span class="tag">AI TOOLS</span>
+        <h3>AI Tools for Everyday Productivity</h3>
+        <p>Explore how AI tools can support everyday tasks.</p>
+        <a href="#" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="blog-card" data-category="Tutorials">
+      <div class="card-image">📱</div>
+      <div class="card-content">
+        <span class="tag">TUTORIALS</span>
+        <h3>Learn Web Development</h3>
+        <p>Start your journey into modern web development.</p>
+        <a href="#" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="empty" id="emptyMessage">No articles found.</p>
+
+  <section class="about" id="about">
+    <h2>About AI & Tech Guide</h2>
+    <p>
+      AI & Tech Guide is a technology blog dedicated
+      to helping beginners understand artificial
+      intelligence, software, digital tools and
+      modern technology through simple guides.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <h3>AI & Tech Guide</h3>
+  <p>Explore. Learn. Innovate.</p>
+  <p>© 2026 AI & Tech Guide. All rights reserved.</p>
+</footer>
+
+<script>
+const buttons = document.querySelectorAll(".category");
+const cards = document.querySelectorAll(".blog-card");
+const searchInput = document.getElementById("searchInput");
+const emptyMessage = document.getElementById("emptyMessage");
+
+let selectedCategory = "All";
+
+function filterArticles() {
+  const search = searchInput.value.toLowerCase();
+  let visible = 0;
+
+  cards.forEach(card => {
+    const category = card.dataset.category;
+    const matchesCategory =
+      selectedCategory === "All" ||
+      category === selectedCategory;
+
+    const matchesSearch =
+      card.textContent.toLowerCase().includes(search);
+
+    const show = matchesCategory && matchesSearch;
+
+    card.style.display = show ? "block" : "none";
+
+    if (show) visible++;
+  });
+
+  emptyMessage.style.display = visible ? "none" : "block";
+}
+
+buttons.forEach(button => {
+  button.addEventListener("click", () => {
+    buttons.forEach(b => b.classList.remove("active"));
+    button.classList.add("active");
+    selectedCategory = button.dataset.category;
+    filterArticles();
+  });
+});
+
+searchInput.addEventListener("input", filterArticles);
+</script>
+
+</body>
+</html>
